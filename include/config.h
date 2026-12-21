@@ -2,6 +2,7 @@
 
 # include <Arduino.h>
 # include "soc/gpio_reg.h"
+# include <Preferences.h>
 
 # define SERVO 13
 // Limites Calibrados
