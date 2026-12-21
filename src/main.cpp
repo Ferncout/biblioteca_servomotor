@@ -12,6 +12,18 @@
 // Pega o 00000000 00000000 00000000 00000001 e empurra SERVO vezes para a esquerda, ficando
 //        00000000 00000000 00010000 00000000
 
+void setup(){
+  pinMode(SERVO, OUTPUT);
+}
+
+void loop(){
+  mover(LIMITE_INFERIOR, LIMITE_SUPERIOR, 20);
+  mover(LIMITE_SUPERIOR, LIMITE_INFERIOR, 20);
+}
+
+
+
+
 struct SERVO_MOTOR {
   uint16_t posicao;
   uint8_t angulo;
@@ -36,14 +48,4 @@ void mover (uint16_t inicio, uint16_t fim, uint16_t passo){
       pulso(us);
     }
   }
-}
-
-
-void setup(){
-  pinMode(SERVO, OUTPUT);
-}
-
-void loop(){
-  mover(LIMITE_INFERIOR, LIMITE_SUPERIOR, 20);
-  mover(LIMITE_SUPERIOR, LIMITE_INFERIOR, 20);
 }
