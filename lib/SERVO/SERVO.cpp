@@ -1,5 +1,9 @@
 # include "SERVO.h"
 
+void SERVO_iniciar(){
+  pinMode(SERVO, OUTPUT);
+}
+
 void SERVO_pulso (uint16_t us){
   Serial.println(us);
   REG_SET_BIT(GPIO_OUT_REG, 1UL << SERVO);
@@ -27,6 +31,8 @@ void SERVO_modoCalibracao(uint16_t LIMITE_INFERIOR_ABS, uint16_t LIMITE_SUPERIOR
 
   if (Serial.available() > 0){
       String input = Serial.readStringUntil('\n');
+      input.trim();
+
       us = input.toInt();
 
       if (us >= LIMITE_INFERIOR_ABS && us <= LIMITE_SUPERIOR_ABS) { // Se estiver na faixa absoluta

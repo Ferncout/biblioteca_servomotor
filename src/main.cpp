@@ -1,7 +1,7 @@
 # include "SERVO.h"
 
 void setup(){
-  pinMode(SERVO, OUTPUT);
+  SERVO_iniciar();
   Serial.begin(115200);
 }
 

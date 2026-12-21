@@ -2,9 +2,7 @@
 
 # include <config.h>
 
-Preferences prefs;
-
-prefs.begin("SERVO", false);
+void SERVO_iniciar();
 
 void SERVO_pulso (uint16_t us);
 
