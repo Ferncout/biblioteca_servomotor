@@ -6,5 +6,5 @@ void setup(){
 }
 
 void loop(){
-  SERVO_mover(1000, 2000, 30);
+  SERVO_modoCalibracao(300, 2800);
 }

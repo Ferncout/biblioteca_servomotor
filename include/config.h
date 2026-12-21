@@ -4,5 +4,9 @@
 # include "soc/gpio_reg.h"
 
 # define SERVO 13
-# define LIMITE_INFERIOR 350 // e não 1000
-# define LIMITE_SUPERIOR 2600 // e não 2000
+// Limites Calibrados
+# define LIMITE_INFERIOR 346 // 345 e não 1000
+# define LIMITE_SUPERIOR 2619 // e não 2000
+
+// # define LIMITE_INFERIOR_ABS 300 
+// # define LIMITE_SUPERIOR_ABS 2800 
