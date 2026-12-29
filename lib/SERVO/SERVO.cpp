@@ -6,9 +6,9 @@ void SERVO_iniciar(){
 
 void SERVO_pulso (uint16_t us){
   Serial.println(us);
-  REG_SET_BIT(GPIO_OUT_REG, 1UL << SERVO);
+  REG_WRITE(GPIO_OUT_W1TS_REG, 1UL << SERVO);
   delayMicroseconds(us);
-  REG_CLR_BIT(GPIO_OUT_REG, 1UL << SERVO);
+  REG_WRITE(GPIO_OUT_W1TC_REG, 1UL << SERVO);
   delay(100);
 }
 
